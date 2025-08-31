@@ -76,7 +76,7 @@ const Footer = () => {
           <Grid item xs={12} md={4}>
             <Box sx={{ mb: 3 }}>
               <Typography variant="h5" sx={{ fontWeight: "bold", mb: 1 }}>
-                Rizing Pay
+                RizeXPay
               </Typography>
               <Typography variant="body2" sx={{ mb: 2, maxWidth: "90%" }}>
                 Empowering businesses with innovative financial technology

@@ -30,7 +30,7 @@ const ImageHeroSection = () => {
       <Container maxWidth="lg">
         <Box textAlign="center" mb={2}>
           <Typography variant="h5" fontWeight="bold">
-            <span style={{ color: "#ff4081" }}>Rizing Pay</span>-{" "}
+            <span style={{ color: "#ff4081" }}>RizeXpay</span>-{" "}
             <span style={{ fontStyle: "italic", fontWeight: "bold" }}>
               " Empowering Rural BHARAT with Seamless Digital Banking and Fintech
               Solutions "

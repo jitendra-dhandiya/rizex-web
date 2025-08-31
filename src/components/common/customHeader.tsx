@@ -31,8 +31,7 @@ import BusinessCenterIcon from "@mui/icons-material/BusinessCenter";
 import BoltIcon from "@mui/icons-material/Bolt";
 import CreditCardIcon from "@mui/icons-material/CreditCard";
 import { useRouter } from "next/router";
-// import Logo from "../../../public/customers image/Rizing Pay (1).svg";
-import logo1 from "../../../public/customers image/Rizing Pay (4).svg";
+import logo1 from "../../../public/logo-1.jpg";
 
 // Type definitions
 interface NavItem {
@@ -65,33 +64,33 @@ interface StyledAppBarProps {
 // Navigation items
 const navItems: NavItem[] = [
   { id: 1, path: "/", label: "Home" },
-  { id: 2, path: "/about", label: "About-us" },
+  { id: 2, path: "/about", label: "About Us" },
   { id: 3, path: "/services", label: "Services" },
   { id: 4, path: "/careers", label: "Careers" },
-  { id: 5, path: "/agent", label: "Become an Agent" },
+  { id: 5, path: "/agent", label: "Become An Agent" },
 ];
 
 // Service items with Material-UI icons and colors
 const serviceItems: ServiceItem[] = [
   {
     id: 1,
-    label: "DMT",
+    label: "Dmt",
     icon: <AttachMoneyIcon />,
-    color: "#2196F3", // Blue
+    color: "#4285F4", // Google Blue
     path: "/services/dmt",
   },
   {
     id: 2,
-    label: "M ATM",
+    label: "M Atm",
     icon: <LocalAtmIcon />,
-    color: "#4CAF50", // Green
+    color: "#34A853", // Google Green
     path: "/services/m-atm",
   },
   {
     id: 3,
-    label: "AePS",
+    label: "Aeps",
     icon: <FingerprintIcon />,
-    color: "#FF9800", // Orange
+    color: "#FF6B35", // Modern Orange
     path: "/services/aeps",
   },
   {
@@ -105,14 +104,14 @@ const serviceItems: ServiceItem[] = [
     id: 5,
     label: "Insurance",
     icon: <HealthAndSafetyIcon />,
-    color: "#FF9800", // Red
+    color: "#E91E63", // Pink
     path: "/services/insurance",
   },
   {
     id: 7,
     label: "Utility Bills",
     icon: <BoltIcon />,
-    color: "#FFEB3B", // Yellow
+    color: "#FFC107", // Amber
     path: "/services/utility-bills",
   },
   {
@@ -124,127 +123,195 @@ const serviceItems: ServiceItem[] = [
   },
 ];
 
-// Styled components
+// Styled components with professional design
 const StyledAppBar = styled(AppBar)<StyledAppBarProps>(
   ({ theme, scrolled }) => ({
-    background: "linear-gradient(135deg, #001F3F, #4B0082, #8A2BE2)",
-    boxShadow: scrolled ? theme.shadows[4] : "none",
-    transition: "background 0.3s ease, box-shadow 0.3s ease",
+    backgroundColor: "#ffffff", // Always white background
+    backdropFilter: scrolled ? "blur(10px)" : "none",
+    boxShadow: scrolled
+      ? "0 8px 32px rgba(0, 0, 0, 0.1)" // Subtle shadow when scrolled
+      : "0 2px 10px rgba(0, 0, 0, 0.05)", // Light shadow when not scrolled
+    transition: "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+    borderBottom: scrolled ? "1px solid rgba(0, 0, 0, 0.1)" : "none",
   })
 );
 
-const NavButton = styled(Button)<{ active: number }>(({ theme, active }) => ({
-  color: "white",
-  fontWeight: 500,
-  fontSize: "1rem",
-  marginLeft: theme.spacing(2),
-  marginRight: theme.spacing(2),
-  position: "relative",
+const LogoContainer = styled(Box)(({ theme }) => ({
+  display: "flex",
+  alignItems: "center",
+  cursor: "pointer",
+  transition: "transform 0.2s ease-in-out",
   "&:hover": {
-    backgroundColor: "transparent",
-    color: "white",
+    transform: "scale(1.05)",
+  },
+  "& img": {
+    height: "60px",
+    width: "auto",
+    // maxWidth: "190px",
+    objectFit: "contain",
+    borderRadius: "8px",
+    boxShadow: "0 2px 8px rgba(0, 0, 0, 0.1)",
+    [theme.breakpoints.down("sm")]: {
+      height: "40px",
+      maxWidth: "140px",
+    },
+  },
+}));
+
+const NavButton = styled(Button)<{ active: number }>(({ theme, active }) => ({
+  color: "#1e293b", // Dark text color for white background
+  fontWeight: active ? 600 : 500,
+  fontSize: "0.95rem",
+  marginLeft: theme.spacing(1),
+  marginRight: theme.spacing(1),
+  padding: "8px 16px",
+  position: "relative",
+  borderRadius: "8px",
+  textTransform: "none",
+  transition: "all 0.3s ease",
+  background: active ? "rgba(59, 130, 246, 0.1)" : "transparent", // Light blue background when active
+  backdropFilter: active ? "blur(10px)" : "none",
+  "&:hover": {
+    backgroundColor: "rgba(59, 130, 246, 0.1)", // Light blue on hover
+    backdropFilter: "blur(10px)",
+    transform: "translateY(-2px)",
   },
   "&::after": {
     content: '""',
     position: "absolute",
-    bottom: 0,
-    left: 0,
-    width: active ? "100%" : "0%",
+    bottom: "-2px",
+    left: "50%",
+    transform: "translateX(-50%)",
+    width: active ? "80%" : "0%",
     height: "2px",
-    backgroundColor: "black",
+    backgroundColor: "#3b82f6", // Blue underline
+    borderRadius: "2px",
     transition: "width 0.3s ease-in-out",
   },
   "&:hover::after": {
-    width: "100%",
+    width: "80%",
   },
 }));
 
-// Modified IconContainer that works on mobile too
 const IconContainer = styled(Box)<IconContainerProps>(
   ({ theme, color, isHovered }) => ({
-    width: "48px",
-    height: "48px",
+    width: "56px",
+    height: "56px",
     display: "flex",
     justifyContent: "center",
     alignItems: "center",
-    borderRadius: "10px",
-    border: isHovered ? `2px solid ${color}` : "none",
-    backgroundColor: isHovered ? "transparent" : color,
-    transition: "all 0.3s ease-in-out",
+    borderRadius: "12px",
+    border: isHovered ? `2px solid ${color}` : "2px solid transparent",
+    backgroundColor: isHovered ? alpha(color, 0.1) : color,
+    transition: "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
     marginBottom: "12px",
     position: "relative",
     overflow: "hidden",
     "&:hover": {
-      transform: "scale(1.1)",
+      transform: "translateY(-4px) scale(1.05)",
+      boxShadow: `0 8px 25px ${alpha(color, 0.4)}`,
     },
-    boxShadow: theme.shadows[4],
-    className: "service-icon",
+    "&::before": {
+      content: '""',
+      position: "absolute",
+      top: 0,
+      left: "-100%",
+      width: "100%",
+      height: "100%",
+      transition: "left 0.5s",
+    },
+    "&:hover::before": {
+      left: "100%",
+    },
   })
 );
 
-// Service Text styling with color change on hover
 const ServiceText = styled(Typography)<ServiceTextProps>(
   ({ theme, isHovered }) => ({
     marginTop: "8px",
     fontSize: "0.875rem",
-    fontWeight: 500,
+    fontWeight: 600,
     textAlign: "center",
     color: isHovered ? theme.palette.primary.main : theme.palette.text.primary,
     transition: "color 0.3s ease-in-out",
-    className: "service-text",
   })
 );
 
-// ServiceItemBox styled component
 const ServiceItemBox = styled(Box)(({ theme }) => ({
   width: "max-content",
   display: "flex",
   flexDirection: "column",
   alignItems: "center",
-  margin: "14px",
-  padding: "10px",
-  borderRadius: theme.shape.borderRadius,
-  transition: "all 0.3s ease-in-out",
+  margin: "12px",
+  padding: "16px 12px",
+  borderRadius: "16px",
+  cursor: "pointer",
+  transition: "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
   "&:hover": {
-    transform: "translateY(-4px)",
+    transform: "translateY(-8px)",
+    backgroundColor: alpha(theme.palette.primary.main, 0.05),
   },
 }));
 
-// Mobile Service Item styled component
 const MobileServiceItem = styled(ListItem)(({ theme }) => ({
   display: "flex",
   alignItems: "center",
-  padding: theme.spacing(1.5),
-  borderBottom: `1px solid ${theme.palette.divider}`,
+  padding: theme.spacing(2, 1.5),
+  borderRadius: "8px",
+  margin: "4px 8px",
+  cursor: "pointer",
+  transition: "all 0.2s ease",
+  "&:hover": {
+    backgroundColor: alpha(theme.palette.primary.main, 0.1),
+    transform: "translateX(8px)",
+  },
   "&:last-child": {
     borderBottom: "none",
   },
 }));
 
-// Responsive styling for login chip
 const LoginChip = styled(Chip)(({ theme }) => ({
-  backgroundColor: "#4CAF50", // Green background
-  color: "#fff", // White text
-  fontWeight: "bold", // Bold text
-  borderRadius: "25px", // Rounded corners
-  padding: "0", // Reset padding to use MUI's default
-  fontSize: "16px", // Bigger text
-  boxShadow: "0px 4px 8px rgba(0,0,0,0.1)", // Subtle shadow
-  transition: "all 0.3s ease", // Smooth transition on hover
+  backgroundColor: "#10B981",
+  color: "#FFFFFF",
+  fontWeight: 600,
+  fontSize: "0.875rem",
+  borderRadius: "24px",
+  padding: "8px 4px",
+  boxShadow: "0 4px 14px rgba(16, 185, 129, 0.4)",
+  transition: "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
   "& .MuiChip-label": {
-    padding: "10px 20px", // Apply padding to the label for larger touch area
+    padding: "8px 20px",
     [theme.breakpoints.down("sm")]: {
-      padding: "8px 12px", // Smaller padding on mobile
-      fontSize: "14px", // Smaller font on mobile
+      padding: "6px 16px",
+      fontSize: "0.8rem",
     },
   },
   "&:hover": {
-    backgroundColor: "#45a049", // Slightly darker green on hover
-    boxShadow: "0px 6px 10px rgba(0,0,0,0.15)", // Enhanced shadow on hover
+    backgroundColor: "#059669",
+    boxShadow: "0 6px 20px rgba(16, 185, 129, 0.5)",
+    transform: "translateY(-2px)",
   },
-  [theme.breakpoints.down("sm")]: {
-    height: "auto", // Auto height for mobile
+  "&:active": {
+    transform: "translateY(0px)",
   },
+}));
+
+const ServiceMenuContainer = styled(Box)(({ theme }) => ({
+  background: "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)",
+  borderRadius: "16px",
+  padding: theme.spacing(3),
+  boxShadow: "0 20px 40px rgba(0, 0, 0, 0.1)",
+  border: "1px solid rgba(255, 255, 255, 0.2)",
+  backdropFilter: "blur(20px)",
+}));
+
+const ServiceMenuHeader = styled(Box)(({ theme }) => ({
+  background: "linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%)",
+  borderRadius: "12px",
+  padding: "12px 24px",
+  textAlign: "center",
+  marginBottom: theme.spacing(3),
+  boxShadow: "0 4px 20px rgba(59, 130, 246, 0.3)",
 }));
 
 const CustomHeader = () => {
@@ -264,15 +331,13 @@ const CustomHeader = () => {
   // Effect to handle scroll
   useEffect(() => {
     const handleScroll = () => {
-      const isScrolled = window.scrollY > 10; // Adjust threshold as needed
+      const isScrolled = window.scrollY > 20;
       if (isScrolled !== scrolled) {
         setScrolled(isScrolled);
       }
     };
 
     window.addEventListener("scroll", handleScroll);
-
-    // Initial check
     handleScroll();
 
     return () => {
@@ -280,29 +345,31 @@ const CustomHeader = () => {
     };
   }, [scrolled]);
 
-  // Create theme with light mode only
+  // Create theme with enhanced colors
   const theme = createTheme({
     palette: {
       mode: "light",
       primary: {
-        main: "#1565C0", // Deeper blue for a stronger appearance
-        light: "#42A5F5", // Keeping the light blue shade
-        dark: "#0D47A1", // Strong contrast for dark
+        main: "#3b82f6",
+        light: "#60a5fa",
+        dark: "#1d4ed8",
       },
       secondary: {
-        main: "#FFB400", // A richer golden yellow for a premium feel
-        light: "#FFD54F",
-        dark: "#F57F17",
-      },
-      info: {
-        main: "#17A2B8", // Balanced cyan for a sleek UI
-        light: "#4FC3F7",
-        dark: "#0277BD",
+        main: "#8b5cf6",
+        light: "#a78bfa",
+        dark: "#7c3aed",
       },
       background: {
-        default: "#FAFAFA", // Softer white for better readability
-        paper: "#FFFFFF", // Keeping paper solid white
+        default: "#f8fafc",
+        paper: "#ffffff",
       },
+      text: {
+        primary: "#1e293b",
+        secondary: "#64748b",
+      },
+    },
+    typography: {
+      fontFamily: "'Inter', 'Roboto', 'Helvetica', 'Arial', sans-serif",
     },
   });
 
@@ -335,58 +402,40 @@ const CustomHeader = () => {
   const toggleMobileServices = () => {
     setMobileServicesOpen(!mobileServicesOpen);
   };
-  const getActiveClass = (path: string) => {
-    return router.asPath === path ? 1 : 0;
+
+  // Fixed function to determine if menu item should be active
+  const getActiveClass = (path: string, label?: string) => {
+    const currentPath = router.asPath;
+
+    // Special handling for Services menu - check if current path starts with /services
+    if (label === "Services") {
+      return currentPath.startsWith("/services") ? 1 : 0;
+    }
+
+    // For other menu items, use exact match
+    return currentPath === path ? 1 : 0;
   };
 
-  // Handle login button click
   const handleLoginClick = () => {
-    // Open the URL in a new tab
     window.open("https://bc.rizingpay.com/users_login", "_blank");
   };
 
-  useEffect(() => {
-    // Check if we are on a service page and highlight "Services"
-    const currentPath = router.asPath;
-    if (currentPath.startsWith("/services")) {
-      setActiveItem(3); // Set the activeItem to the "Services" button if on a services page
-    } else {
-      // Reset activeItem based on the exact match for the path
-      navItems.forEach((item) => {
-        if (item.path === currentPath) {
-          setActiveItem(item.id);
-        }
-      });
-    }
-  }, [router.asPath]);
-  const formatLabel = (label: string) => {
-    return label
-      .toLowerCase()
-      .split(/[\s-]/)
-      .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
-      .join(" ");
+  const handleLogoClick = () => {
+    router.push("/");
   };
+
+  // Remove the useEffect that was interfering - we don't need it with the new approach
+  // The getActiveClass function handles everything we need
 
   return (
     <ThemeProvider theme={theme}>
       <StyledAppBar position="fixed" scrolled={scrolled}>
         <Container maxWidth="lg">
-          <Toolbar disableGutters>
+          <Toolbar disableGutters sx={{ minHeight: { xs: 64, md: 70 } }}>
             {/* Logo */}
-            <Box
-              sx={{
-                display: "flex",
-                alignItems: "center",
-                flexGrow: { xs: 1, md: 0 },
-              }}
-            >
-              <img
-                src={logo1.src}
-                alt="Rizing Pay Logo"
-                // style={{ height: "80px", width: "auto" }}
-                style={{ height: "70px", width: "100px" }} // Adjust these values as needed
-              />
-            </Box>
+            <LogoContainer onClick={handleLogoClick}>
+              <img src={logo1.src} alt="RizeXPay Solutions" />
+            </LogoContainer>
 
             {/* Desktop Navigation */}
             <Box
@@ -394,16 +443,16 @@ const CustomHeader = () => {
                 flexGrow: 1,
                 display: { xs: "none", md: "flex" },
                 justifyContent: "center",
+                ml: 4,
               }}
             >
               {navItems.map((item) =>
                 item.label === "Services" ? (
                   <Box key={item.id}>
                     <NavButton
-                      active={getActiveClass(item.path)}
+                      active={getActiveClass(item.path, item.label)} // Pass the label for Services
                       aria-controls="services-menu"
                       aria-haspopup="true"
-                      sx={{ textTransform: "none" }}
                       onClick={handleServiceMenuOpen}
                       onMouseEnter={handleServiceMenuOpen}
                       endIcon={
@@ -412,17 +461,13 @@ const CustomHeader = () => {
                             transform: isDropdownOpen
                               ? "rotate(180deg)"
                               : "rotate(0deg)",
-                            transition: "transform 0.3s",
-                            textTransform: "none",
+                            transition:
+                              "transform 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
                           }}
                         />
                       }
                     >
-                      {/* {item.label} */}
-                      <Typography textTransform={"none"} color="white">
-                        {item.label}
-                      </Typography>
-                      {/* {formatLabel(item.label)} */}
+                      {item.label}
                     </NavButton>
                     <Menu
                       id="services-menu"
@@ -434,22 +479,20 @@ const CustomHeader = () => {
                       }}
                       sx={{
                         "& .MuiPaper-root": {
-                          width: 600,
-                          mt: 6.4,
-                          borderRadius: 2,
-                          boxShadow: 8,
-                          backdropFilter: "blur(8px)",
-                          color: "white",
+                          width: 650,
+                          mt: 1.5,
+                          borderRadius: 3,
+                          border: "none",
+                          boxShadow: "0 25px 50px -12px rgba(0, 0, 0, 0.25)",
+                          overflow: "visible",
                         },
                       }}
                       PaperProps={{
-                        elevation: 8,
-                        sx: {
-                          p: 2,
-                        },
+                        elevation: 0,
+                        sx: { p: 0 },
                       }}
                       anchorOrigin={{
-                        vertical: "top",
+                        vertical: "bottom",
                         horizontal: "center",
                       }}
                       transformOrigin={{
@@ -457,91 +500,67 @@ const CustomHeader = () => {
                         horizontal: "center",
                       }}
                     >
-                      {/* <Typography
-                        variant="overline"
-                        sx={{
-                          display: "block",
-                          textAlign: "center",
-                          padding: "8px 16px",
-                          borderRadius: "8px",
-                          fontWeight: "bold",
-                          boxShadow: 3,
-                          backgroundImage:
-                            "linear-gradient(135deg, #001F3F, #4B0082, #8A2BE2)",
-                          WebkitBackgroundClip: "text",
-                          WebkitTextFillColor: "transparent",
-                          fontSize: "1rem",
-                        }}
-                      >
-                        Our Services
-                      </Typography> */}
-                      <Box
-                        sx={{
-                          backgroundImage:
-                            "linear-gradient(135deg, #001F3F, #4B0082, #8A2BE2)",
-                          borderRadius: "8px",
-                          padding: "8px 16px",
-                          textAlign: "center",
-                          boxShadow: 3,
-                          mb: 1, // optional margin bottom
-                        }}
-                      >
-                        <Typography
-                          variant="overline"
-                          sx={{
-                            color: "#FFFFFF",
-                            fontWeight: "bold",
-                          }}
-                        >
-                          Our Services
-                        </Typography>
-                      </Box>
+                      <ServiceMenuContainer>
+                        <ServiceMenuHeader>
+                          <Typography
+                            variant="h6"
+                            sx={{
+                              color: "#ffffff",
+                              fontWeight: 700,
+                              letterSpacing: "0.5px",
+                            }}
+                          >
+                            Our Services
+                          </Typography>
+                        </ServiceMenuHeader>
 
-                      <Grid container spacing={1} justifyContent="center">
-                        {serviceItems.map((service: any) => (
-                          <Grid item key={service.id}>
-                            <ServiceItemBox
-                              onMouseEnter={() =>
-                                setHoveredServiceItem(service.id)
-                              }
-                              onMouseLeave={() => setHoveredServiceItem(null)}
-                              onClick={() => {
-                                // At This Place
-                                router.push(service.path);
-                                setIsDropdownOpen(false);
-                              }}
-                            >
-                              <IconContainer
-                                isHovered={hoveredServiceItem === service.id}
-                                color={service.color}
+                        <Grid container spacing={2} justifyContent="center">
+                          {serviceItems.map((service: any) => (
+                            <Grid item key={service.id}>
+                              <ServiceItemBox
+                                onMouseEnter={() =>
+                                  setHoveredServiceItem(service.id)
+                                }
+                                onMouseLeave={() => setHoveredServiceItem(null)}
+                                onClick={() => {
+                                  router.push(service.path);
+                                  setIsDropdownOpen(false);
+                                }}
                               >
-                                {React.cloneElement(service.icon, {
-                                  sx: {
-                                    color:
-                                      hoveredServiceItem === service.id
-                                        ? service.color
-                                        : theme.palette.common.white,
-                                    fontSize: "1.5rem",
-                                  },
-                                })}
-                              </IconContainer>
-                              <ServiceText
-                                isHovered={hoveredServiceItem === service.id}
-                              >
-                                {service.label}
-                              </ServiceText>
-                            </ServiceItemBox>
-                          </Grid>
-                        ))}
-                      </Grid>
+                                <IconContainer
+                                  isHovered={hoveredServiceItem === service.id}
+                                  color={service.color}
+                                >
+                                  {React.cloneElement(service.icon, {
+                                    sx: {
+                                      color:
+                                        hoveredServiceItem === service.id
+                                          ? service.color
+                                          : theme.palette.common.white,
+                                      fontSize: "1.75rem",
+                                    },
+                                  })}
+                                </IconContainer>
+                                <ServiceText
+                                  isHovered={hoveredServiceItem === service.id}
+                                >
+                                  {service.label}
+                                </ServiceText>
+                              </ServiceItemBox>
+                            </Grid>
+                          ))}
+                        </Grid>
+                      </ServiceMenuContainer>
                     </Menu>
                   </Box>
                 ) : (
                   <NavButton
                     key={item.id}
-                    active={getActiveClass(item.path)}
-                    href={item.path}
-                    onClick={() => setActiveItem(item.id)}
+                    active={getActiveClass(item.path)} // Regular items don't need label
+                    onClick={() => {
+                      router.push(item.path);
+                      setActiveItem(item.id);
+                    }}
                   >
                     {item.label}
                   </NavButton>
@@ -551,16 +570,25 @@ const CustomHeader = () => {
 
             {/* Login Button for Desktop */}
             <Box sx={{ display: { xs: "none", md: "flex" } }}>
-              <LoginChip label="Login" onClick={handleLoginClick} />
+              <LoginChip
+                label="Login"
+                // onClick={handleLoginClick}
+              />
             </Box>
 
             {/* Mobile Menu Button */}
-            <Box sx={{ display: { md: "none" }, ml: 1 }}>
+            <Box sx={{ display: { md: "none" }, ml: "auto" }}>
               <IconButton
-                color="primary"
+                color="inherit"
                 aria-label="open drawer"
                 edge="start"
                 onClick={handleMobileMenuOpen}
+                sx={{
+                  color: "#1e293b", // Dark color for white background
+                  "&:hover": {
+                    backgroundColor: "rgba(59, 130, 246, 0.1)", // Light blue hover
+                  },
+                }}
               >
                 <MenuIcon />
               </IconButton>
@@ -574,32 +602,35 @@ const CustomHeader = () => {
               sx={{
                 display: { xs: "block", md: "none" },
                 "& .MuiPaper-root": {
-                  width: "80%",
-                  maxWidth: 300,
-                  bgcolor: "linear-gradient(135deg, #5C7CA6, #9370DB, #B9A9F5)",
+                  width: "85vw",
+                  maxWidth: 320,
+                  borderRadius: "12px",
+                  background:
+                    "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)",
+                  boxShadow: "0 20px 40px rgba(0, 0, 0, 0.15)",
+                  border: "1px solid rgba(255, 255, 255, 0.2)",
                 },
               }}
             >
               {/* Login Button in Mobile Menu */}
               <MenuItem
                 onClick={() => {
-                  handleLoginClick();
+                  // handleLoginClick();
                   handleMobileMenuClose();
                 }}
                 sx={{
-                  backgroundColor: "rgba(76, 175, 80, 0.1)", // Light green background
-                  borderBottom: "1px solid rgba(76, 175, 80, 0.3)", // Green border
-                  margin: "8px",
-                  borderRadius: "4px",
+                  background: "linear-gradient(135deg, #10B981, #059669)",
+                  color: "white",
+                  margin: "12px",
+                  borderRadius: "8px",
+                  fontWeight: 600,
+                  "&:hover": {
+                    background: "linear-gradient(135deg, #059669, #047857)",
+                  },
                 }}
               >
                 <Typography
-                  sx={{
-                    color: "#4CAF50",
-                    fontWeight: "bold",
-                    width: "100%",
-                    textAlign: "center",
-                  }}
+                  sx={{ width: "100%", textAlign: "center", fontWeight: 600 }}
                 >
                   Login
                 </Typography>
@@ -611,11 +642,19 @@ const CustomHeader = () => {
                     <MenuItem
                       onClick={toggleMobileServices}
                       sx={{
-                        color:
-                          "linear-gradient(135deg, #5C7CA6, #9370DB, #B9A9F5)",
+                        color: theme.palette.text.primary,
+                        fontWeight: 500,
+                        mx: 1,
+                        borderRadius: "8px",
+                        "&:hover": {
+                          backgroundColor: alpha(
+                            theme.palette.primary.main,
+                            0.1
+                          ),
+                        },
                       }}
                     >
-                      <Typography>{item.label}</Typography>
+                      <Typography fontWeight={500}>{item.label}</Typography>
                       <Box sx={{ flexGrow: 1 }} />
                       <KeyboardArrowDownIcon
                         sx={{
@@ -638,29 +677,35 @@ const CustomHeader = () => {
                             onClick={() =>
                               handleMobileServiceClick(service.path)
                             }
-                            sx={{ pl: 4 }}
+                            sx={{ pl: 3 }}
                           >
                             <Box
                               sx={{
-                                width: 32,
-                                height: 32,
-                                borderRadius: "8px",
+                                width: 36,
+                                height: 36,
+                                borderRadius: "10px",
                                 backgroundColor: service.color,
                                 display: "flex",
                                 justifyContent: "center",
                                 alignItems: "center",
                                 mr: 2,
+                                boxShadow: `0 2px 8px ${alpha(
+                                  service.color,
+                                  0.3
+                                )}`,
                               }}
                             >
                               {React.cloneElement(service.icon, {
-                                sx: { color: "white", fontSize: "1.2rem" },
+                                sx: { color: "white", fontSize: "1.3rem" },
                               })}
                             </Box>
-                            <Typography>{service.label}</Typography>
+                            <Typography fontWeight={500}>
+                              {service.label}
+                            </Typography>
                             <Box sx={{ flexGrow: 1 }} />
                             <KeyboardArrowRightIcon
                               fontSize="small"
-                              color="action"
+                              sx={{ color: theme.palette.text.secondary }}
                             />
                           </MobileServiceItem>
                         ))}
@@ -675,13 +720,16 @@ const CustomHeader = () => {
                       handleMobileMenuClose();
                     }}
                     sx={{
-                      color:
-                        "linear-gradient(135deg, #5C7CA6, #9370DB, #B9A9F5)",
+                      color: theme.palette.text.primary,
+                      fontWeight: 500,
+                      mx: 1,
+                      borderRadius: "8px",
+                      "&:hover": {
+                        backgroundColor: alpha(theme.palette.primary.main, 0.1),
+                      },
                     }}
                   >
-                    <Typography textAlign="center" textTransform={"none"}>
-                      {formatLabel(item.label)}
-                    </Typography>
+                    <Typography fontWeight={500}>{item.label}</Typography>
                   </MenuItem>
                 )
               )}
@@ -690,7 +738,7 @@ const CustomHeader = () => {
         </Container>
       </StyledAppBar>
       {/* Add toolbar placeholder to prevent content from hiding behind AppBar */}
-      <Toolbar />
+      <Toolbar sx={{ minHeight: { xs: 64, md: 70 } }} />
     </ThemeProvider>
   );
 };
