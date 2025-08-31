@@ -29,7 +29,7 @@ const CommonServices = ({
       </Box>
 
       <Box>
-        <BenefitsSection title={benefitsTitle} benefits={benefitsData} />/
+        <BenefitsSection subtitle="" title={benefitsTitle} benefits={benefitsData} />/
       </Box>
     </Box>
   );

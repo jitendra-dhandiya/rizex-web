@@ -85,25 +85,23 @@ const Footer = () => {
               <Box sx={{ display: "flex", alignItems: "flex-start", mb: 1 }}>
                 <PhoneIcon sx={{ mr: 1, fontSize: 20 }} />
                 <Box>
-                  <Typography variant="body2">0565 355 5722</Typography>
-                  <Typography variant="body2">+91 7599909376</Typography>
-                  <Typography variant="body2">+91 8532806132</Typography>
+                  
+                  <Typography variant="body2">+91 9462359939</Typography>
                 </Box>
               </Box>
               <Box sx={{ display: "flex", alignItems: "flex-start", mb: 1 }}>
                 <EmailIcon sx={{ mr: 1, fontSize: 20 }} />
                 <Box>
-                  <Typography variant="body2">account@rizingpay.com</Typography>
-                  <Typography variant="body2">support@rizingpay.com</Typography>
+                  <Typography variant="body2">rizexpaysolutionspvtltd@gmail.com</Typography>
                   <Typography variant="body2">hr@rizingpay.com</Typography>
                 </Box>
               </Box>
               <Box sx={{ display: "flex", alignItems: "flex-start" }}>
                 <LocationIcon sx={{ mr: 1, fontSize: 20 }} />
                 <Typography variant="body2">
-                  Hari Nagar P/O Krishna Nagar
+                  Tiwari Choraya Sursagar
                   <br />
-                  Mathura UP India 281004
+                  Kali Beri Jodhpur, Rajasthan 342024
                 </Typography>
               </Box>
             </Box>
