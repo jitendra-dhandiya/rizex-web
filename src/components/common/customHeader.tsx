@@ -27,11 +27,10 @@ import LocalAtmIcon from "@mui/icons-material/LocalAtm";
 import FingerprintIcon from "@mui/icons-material/Fingerprint";
 import FlightIcon from "@mui/icons-material/Flight";
 import HealthAndSafetyIcon from "@mui/icons-material/HealthAndSafety";
-import BusinessCenterIcon from "@mui/icons-material/BusinessCenter";
 import BoltIcon from "@mui/icons-material/Bolt";
 import CreditCardIcon from "@mui/icons-material/CreditCard";
 import { useRouter } from "next/router";
-import logo1 from "../../../public/logo-1.jpg";
+import logo1 from "../../../public/rixingLogo.jpg";
 
 // Type definitions
 interface NavItem {
@@ -416,9 +415,6 @@ const CustomHeader = () => {
     return currentPath === path ? 1 : 0;
   };
 
-  const handleLoginClick = () => {
-    window.open("https://bc.rizingpay.com/users_login", "_blank");
-  };
 
   const handleLogoClick = () => {
     router.push("/");
@@ -426,7 +422,7 @@ const CustomHeader = () => {
 
   // Remove the useEffect that was interfering - we don't need it with the new approach
   // The getActiveClass function handles everything we need
-
+  
   return (
     <ThemeProvider theme={theme}>
       <StyledAppBar position="fixed" scrolled={scrolled}>
@@ -570,10 +566,10 @@ const CustomHeader = () => {
 
             {/* Login Button for Desktop */}
             <Box sx={{ display: { xs: "none", md: "flex" } }}>
-              <LoginChip
+              {/* <LoginChip
                 label="Login"
                 // onClick={handleLoginClick}
-              />
+              /> */}
             </Box>
 
             {/* Mobile Menu Button */}

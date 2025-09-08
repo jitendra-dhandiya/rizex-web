@@ -157,7 +157,7 @@ const RetailerTestimonials = () => {
       name: "Umesh",
       location: "UP",
       testimonial:
-        "मैं  2- 3  पोर्टल प्रयोग  करता था पर मुझे Rizing pay  की AEPS सर्विस सबसे आरामदायक लगी और कमीशन भी अच्छा है एक रिटेलर को और क्या चाहिए ",
+        "मैं  2- 3  पोर्टल प्रयोग  करता था पर मुझे RizeXpay  की AEPS सर्विस सबसे आरामदायक लगी और कमीशन भी अच्छा है एक रिटेलर को और क्या चाहिए ",
       avatarSrc:
       customer1.src,
     },
@@ -165,14 +165,14 @@ const RetailerTestimonials = () => {
       name: "Harpreet Singh",
       location: "Punjab",
       testimonial:
-        "Rizing Pay AEPS is very easy to use. If there is some issue some day, customer care is very quick to resolve it. ​",
+        "RizeXpay AEPS is very easy to use. If there is some issue some day, customer care is very quick to resolve it. ​",
       avatarSrc: customer2.src,
     },
     {
       name: "Chanchal",
       location: "Mathura",
       testimonial:
-        "AEPS is a helpful service by Rizing Pay for customers. They just need to use their finger scan to withdraw cash from their bank account. ​",
+        "AEPS is a helpful service by RizeXpay for customers. They just need to use their finger scan to withdraw cash from their bank account. ​",
       avatarSrc: customer3.src,
     },
   ];

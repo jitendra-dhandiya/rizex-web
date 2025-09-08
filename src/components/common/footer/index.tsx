@@ -49,9 +49,9 @@ const Footer = () => {
   ];
 
   const socialIcons = [
-    { icon: <TwitterIcon />, link: "https://x.com/pay_rizing?t=OIB2qU-hFiTjNHhqvvlZtg&s=09" },
-    { icon: <LinkedInIcon />, link: "https://www.linkedin.com/in/rizing-pay-66747934a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" },
-    { icon: <InstagramIcon />, link: "https://www.instagram.com/rizing_pay?igsh=d245NWF5NGJrMWxh" },
+    { icon: <TwitterIcon />, link: "https://x.com" },
+    { icon: <LinkedInIcon />, link: "https://www.linkedin.com" },
+    { icon: <InstagramIcon />, link: "https://www.instagram.com" },
   ];
   
 
@@ -93,7 +93,7 @@ const Footer = () => {
                 <EmailIcon sx={{ mr: 1, fontSize: 20 }} />
                 <Box>
                   <Typography variant="body2">rizexpaysolutionspvtltd@gmail.com</Typography>
-                  <Typography variant="body2">hr@rizingpay.com</Typography>
+                  <Typography variant="body2">hr@rizeXpay.com</Typography>
                 </Box>
               </Box>
               <Box sx={{ display: "flex", alignItems: "flex-start" }}>
@@ -241,7 +241,7 @@ const Footer = () => {
           }}
         >
           <Typography variant="body2" color="white">
-            © {new Date().getFullYear()} Rizing Pay. All rights reserved.
+            © {new Date().getFullYear()} RizeXpay Solutions Pvt Ltd. All rights reserved.
           </Typography>
           <Box sx={{ display: "flex", gap: 2, mt: isMobile ? 2 : 0 }}>
             <Link

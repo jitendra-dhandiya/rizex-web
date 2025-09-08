@@ -88,7 +88,7 @@ const VisionMission = () => {
                 >
                   At{" "}
                   <span style={{ fontStyle: "italic", color: "#3f51b5" }}>
-                    Rizing Pay
+                    RizeXpay
                   </span>
                   ,
                 </Typography>

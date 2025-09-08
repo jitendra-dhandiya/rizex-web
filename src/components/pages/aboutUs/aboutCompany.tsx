@@ -7,7 +7,7 @@ import {
   Container,
 } from "@mui/material";
 import Image from "next/image";
-import businessImage from "../../../../public/customers image/10.svg";
+import businessImage from "../../../../public/updated/images/rizexpayimage.png";
 
 const CompanyInfo = () => {
   return (
@@ -23,13 +23,13 @@ const CompanyInfo = () => {
               We're on a Mission to Change Your View of B2B
             </Typography>
             <Typography variant="body1" sx={{ mt: 2, color: "#424242" }}>
-              Rizing Pay has been transforming the B2B space for the last{" "}
+              RizeXpay has been transforming the B2B space for the last{" "}
               <strong>3 years</strong>, partnering with neighborhood retail
               stores and enabling them with tools to provide assisted financial
               and digital commerce services to their local communities.
             </Typography>
             <Typography variant="body1" sx={{ mt: 2, color: "#424242" }}>
-              We operate on a <strong>Rizing Pay Portal</strong>, where we
+              We operate on a <strong>RizeXpay Portal</strong>, where we
               empower local businesses with digital solutions, skill development
               programs, and financial inclusion services.
             </Typography>
@@ -41,7 +41,7 @@ const CompanyInfo = () => {
                   variant="h6"
                   sx={{ fontWeight: "bold", color: "#1a237e" }}
                 >
-                  Why Rizing Pay?
+                  Why RizeXpay ?
                 </Typography>
                 <Typography variant="body2" sx={{ mt: 1, color: "#616161" }}>
                   - <strong>15+ Lakh </strong> Active Reatiler Partners <br />-
@@ -58,7 +58,7 @@ const CompanyInfo = () => {
           <Grid item xs={12} md={5}>
             <Image
               src={businessImage.src}
-              alt="Rizing Pay Business"
+              alt="RizeXpay Business"
               width={400}
               height={100}
               style={{

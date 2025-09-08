@@ -51,7 +51,7 @@ const jobListings = [
     id: 2,
     title: "CRM Specialist",
     department: "Marketing",
-    location: "Bengaluru",
+    location: "New-Delhi",
     type: "Full-time",
     description:
       "Manage and optimize CRM platforms to enhance customer engagement, retention, and conversion through data-driven campaigns.",
@@ -66,7 +66,7 @@ const jobListings = [
     id: 3,
     title: "Telecom Sales Executive",
     department: "Sales",
-    location: "Delhi",
+    location: "New-Delhi",
     type: "Full-time",
     description:
       "Lead B2B and B2C telecom product sales by engaging clients, identifying needs, and driving revenue growth across regional markets.",
@@ -81,7 +81,7 @@ const jobListings = [
     id: 4,
     title: "Marketing Executive",
     department: "Marketing",
-    location: "Mumbai",
+    location: "New-Delhi",
     type: "Full-time",
     description:
       "Execute multi-channel marketing campaigns and help drive brand awareness and product adoption through creative strategies.",
@@ -91,7 +91,7 @@ const jobListings = [
     id: 5,
     title: "Accounts & Finance Analyst",
     department: "Finance",
-    location: "Hyderabad",
+    location: "New-Delhi",
     type: "Full-time",
     description:
       "Handle financial planning, reporting, and compliance while supporting budgeting and internal audits.",
@@ -101,7 +101,7 @@ const jobListings = [
     id: 6,
     title: "Insurance Advisor",
     department: "Insurance",
-    location: "Chennai",
+    location: "New-Delhi",
     type: "Full-time",
     description:
       "Guide clients on insurance options, manage policy renewals, and ensure compliance with industry standards.",
@@ -128,15 +128,16 @@ const jobListings = [
     ],
   },
   {
-    id: 8,
-    title: "Software Developer - AI/ML & Deep Learning",
-    department: "Engineering",
-    location: "Bengaluru",
-    type: "Full-time",
-    description:
-      "Develop intelligent systems using deep learning frameworks for computer vision, NLP, and predictive modeling applications.",
-    skills: ["Python", "TensorFlow", "PyTorch", "Machine Learning"],
-  },
+  id: 8,
+  title: "Software Developer - Java Full Stack Developer",
+  department: "Engineering",
+  location: "Jodhpur",
+  type: "Full-time",
+  description:
+    "Design, develop, and maintain scalable full-stack web applications using Java, Spring Boot, and modern front-end frameworks. Collaborate with cross-functional teams to deliver high-performance, secure, and user-friendly software solutions.",
+  skills: ["Java", "Spring Boot", "JavaScript", "React", "REST APIs", "SQL", "HTML/CSS"],
+}
+
 ];
 
 // Department icons mapping

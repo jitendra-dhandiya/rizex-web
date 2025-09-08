@@ -8,9 +8,7 @@ import {
   Box,
   Container,
 } from "@mui/material";
-import microAtmImage from "../../../../../public/services.png";
-import Image from "next/image";
-import insuranceImage2 from "../../../../../public/newImages/home/bbps2.png";
+import bbpsImage1 from "../../../../../public/updated/images/bbps1.png";
 import { useRouter } from "next/router";
 const ServiceSectionUtilityBillPayment = () => {
   const router = useRouter();
@@ -53,10 +51,10 @@ const ServiceSectionUtilityBillPayment = () => {
                     fontSize: "1rem", // Slightly larger font for better readability
                   }}
                 >
-                  Rizing Payis a one-stop solution for all your banking needs,
+                  RizeXpay is a one-stop solution for all your banking needs,
                   whether it's balance inquiries, mini statement prints, or cash
                   withdrawals.
-                  <strong> RIzing Pay </strong> merchant simplifies your
+                  <strong> RizeXpay </strong> merchant simplifies your
                   financial transactions while offering convenience near your
                   home.
                 </Typography>
@@ -79,10 +77,7 @@ const ServiceSectionUtilityBillPayment = () => {
             {/* Left Side - Image */}
             <Grid item xs={12} md={6}>
               <img
-                src={
-                  // 'https://finkeda.com/wp-content/uploads/2024/10/Utility-Payments-2.png'
-                  insuranceImage2.src
-                }
+                src={bbpsImage1.src}
                 alt="Fintech illustration"
                 width={600}
                 height={300} // Adjusted height for better proportion

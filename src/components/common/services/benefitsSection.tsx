@@ -1,5 +1,6 @@
 import React from 'react';
 import { DollarSign, Users, Clock, TrendingUp, BookOpen, Zap } from 'lucide-react';
+import { useRouter } from 'next/router';
 
 interface Benefit {
   icon: React.ReactNode;
@@ -162,8 +163,8 @@ const BenefitsSection = ({
   const [hoveredCard, setHoveredCard] = React.useState<number | null>(null);
   const [hoveredButton, setHoveredButton] = React.useState(false);
 
-  const titleParts = title.split('Rizing Pay');
-
+  const titleParts = title.split('RizeXpay');
+const router = useRouter();
   return (
     <div style={styles.container}>
       <div style={styles.wrapper}>
@@ -176,14 +177,13 @@ const BenefitsSection = ({
           <h1 style={styles.title}>
             {titleParts[0]}
             <span style={styles.titleHighlight}>
-              Rizing Pay
+              RizeXpay
             </span>
             {titleParts[1]}
           </h1>
           
           <p style={styles.subtitle}>
             {subtitle}{" "}
-            <span style={styles.subtitleHighlight}>Rizing Pay</span>
           </p>
           
           <div style={styles.decorativeLine} />
@@ -267,6 +267,7 @@ const BenefitsSection = ({
               }}
               onMouseEnter={() => setHoveredButton(true)}
               onMouseLeave={() => setHoveredButton(false)}
+              onClick={()=>router.push('/agent')}
             >
               Become a Merchant
             </button>

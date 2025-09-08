@@ -53,7 +53,7 @@ const ServiceSectionPanCard = () => {
                     fontSize: "1rem", // Slightly larger font for better readability
                   }}
                 >
-                  <strong>Rizing Pay</strong>
+                  <strong>RizeXpay</strong>
                   PAN Card services, in collaboration with Unit Trust of India,
                   help people to instantly quickly apply for a new PAN card or
                   update their current PAN information

@@ -15,19 +15,19 @@ const MeetingIllustration = () => {
             fontWeight="bold"
             sx={{ color: "#3f51b5" }}
           >
-            Rizing Pay
+            RizeXpay
           </Typography>
           <Typography variant="h5" fontWeight="bold" sx={{ mt: 1 }} color="secondary">
             Your Ultimate Destination for One-stop Digital Banking Services
             And Fintech Solutions
           </Typography>
           <Typography variant="body1" sx={{ mt: 2, color: "#555" }}>
-            We at <b>Rizing Pay</b> are renowned for easy, reliable, instant digital
+            We at <b>RizeXpay</b> are renowned for easy, reliable, instant digital
             banking services and unparalleled fintech solutions while ensuring
             digital convenience in small towns and rural areas. Customers in
             remote areas can now effortlessly take advantage of a comprehensive
             range of digital banking and financial services just by visiting
-            nearby <b>Rizing Pay</b> merchants. Our goal is to make every digital
+            nearby <b>RizeXpay</b> merchants. Our goal is to make every digital
             banking service easily accessible, secure, and even more convenient
             everywhere.
           </Typography>

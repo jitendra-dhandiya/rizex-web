@@ -67,7 +67,7 @@ const FeaturesSection = () => {
       image: card2.src,
       title: "Security Is Our Top Priority",
       description:
-        "At Rizing Pay, we prioritize your financial safety by offering secure, reliable, and user-friendly fintech solutions.",
+        "At RizeXpay, we prioritize your financial safety by offering secure, reliable, and user-friendly fintech solutions.",
     },
     {
       image: card3.src,
@@ -118,7 +118,7 @@ const FeaturesSection = () => {
           color="primary"
           gutterBottom
         >
-          Why Rizing Pay ?
+          Why RizeXpay ?
         </Typography>
         <Grid container spacing={4} justifyContent="center">
           {features.map((feature, index) => (

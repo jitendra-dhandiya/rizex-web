@@ -8,7 +8,7 @@ import {
   Box,
   Container,
 } from "@mui/material";
-import microAtmImage from "../../../../../public/improved/mtam improved.png";
+import microAtmImage from "../../../../../public/updated/images/ministatment-image.png";
 import { useRouter } from "next/router";
 
 const ServiceSectionMicroATM = () => {
@@ -36,7 +36,7 @@ const ServiceSectionMicroATM = () => {
                 src={microAtmImage.src}
                 alt="Fintech illustration"
                 width={600}
-                height={300} // Adjusted height for better proportion
+                height={250} // Adjusted height for better proportion
                 style={{ borderRadius: "8px", objectFit: "cover" }} // Rounded corners
               />
             </Grid>
@@ -64,7 +64,7 @@ const ServiceSectionMicroATM = () => {
                   mATM is a one-stop solution for all your banking needs,
                   whether it's balance inquiries, mini statement prints, or cash
                   withdrawals.
-                  <strong> RIzing Pay </strong> merchant simplifies your
+                  <strong> RizeXpay </strong> merchant simplifies your
                   financial transactions while offering convenience near your
                   home.
                 </Typography>

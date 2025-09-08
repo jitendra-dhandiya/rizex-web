@@ -6,23 +6,23 @@ import "swiper/css/pagination";
 import "swiper/css/navigation";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
 import { Container, Typography, Box } from "@mui/material";
-import image1 from "../../../../../public/newImages/bbps1.jpg";
-import image2 from "../../../../../public/newImages/dm1.jpg";
-import image3 from "../../../../../public/newImages/pancard1.jpg";
-import image4 from "../../../../../public/newImages/travel1.jpg";
-import image5 from "../../../../../public/customers image/matm banner improved (1).png";
-import image6 from "../../../../../public/newImages/Insurance final (1).png";
-import image7 from "../../../../../public/newImages/pancard1.jpg";
+import travel1 from "../../../../../public/updated/banners/travel-banner-1.png";
+import travel2 from "../../../../../public/updated/banners/travel-banner-3.png";
+import aeps1 from "../../../../../public/updated/banners/aeps-banner-1 (2).png";
+import aeps2 from "../../../../../public/updated/banners/aeps-banner-3.png";
+import insuarnce1 from "../../../../../public/updated/banners/insurance-banner-2.png";
+import bbpaBanner1 from "../../../../../public/updated/banners/bbps-banner-3.png";
+import panCardBanner1 from "../../../../../public/updated/banners/pan-cardbanner-13.png";
 
 const ImageHeroSection = () => {
   const images = [
-    image1.src,
-    image6.src,
-    image2.src,
-    image3.src,
-    image4.src,
-    image5.src,
-    image7.src,
+    aeps1.src,
+    travel1.src,
+    insuarnce1.src,
+    aeps2.src,
+    bbpaBanner1.src,
+    panCardBanner1.src,
+    travel2.src,
   ];
 
   return (
@@ -32,8 +32,8 @@ const ImageHeroSection = () => {
           <Typography variant="h5" fontWeight="bold">
             <span style={{ color: "#ff4081" }}>RizeXpay</span>-{" "}
             <span style={{ fontStyle: "italic", fontWeight: "bold" }}>
-              " Empowering Rural BHARAT with Seamless Digital Banking and Fintech
-              Solutions "
+              " Empowering Rural BHARAT with Seamless Digital Banking and
+              Fintech Solutions "
             </span>
           </Typography>
         </Box>

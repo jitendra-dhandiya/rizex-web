@@ -31,7 +31,7 @@ import LaptopIcon from "@mui/icons-material/Laptop";
 import PersonIcon from "@mui/icons-material/Person";
 import AccessTimeIcon from "@mui/icons-material/AccessTime";
 import AppsIcon from "@mui/icons-material/Apps";
-import partnerImg from "../../../../public/customers image/Become an agent.svg";
+import partnerImg from "../../../../public/updated/images/Become an agent.png";
 
 const BecomeAnAgent = () => {
   const [activeStep, setActiveStep] = useState(0);
@@ -302,7 +302,7 @@ const BecomeAnAgent = () => {
                   />
                 </Box>
                 <Typography variant="body2" color="text.secondary">
-                  We at Rizingpay provide all the solutions to enhance its
+                  We at RizeXpay provide all the solutions to enhance its
                   marketing and support system while we manage all the backend
                   technical and operational work.
                 </Typography>
@@ -683,8 +683,6 @@ const BecomeAnAgent = () => {
                   p: 4,
                   borderRadius: 2,
                   textAlign: "center",
-                  // background:
-                  //   "linear-gradient(135deg, #f5f7fa 0%, #e4e8ef 100%)",
                   background:
                     "linear-gradient(135deg, #001F3F, #4B0082, #8A2BE2)",
                 }}

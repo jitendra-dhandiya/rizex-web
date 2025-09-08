@@ -1,5 +1,6 @@
 import { Box, Typography, Container, Grid } from "@mui/material";
-
+import aboutUsImage from "../../../../public/updated/images/new-about-us.jpg";
+import Image from "next/image";
 const MidSection = () => {
   return (
     <Container maxWidth="lg" sx={{ py: 5 }}>
@@ -15,7 +16,7 @@ const MidSection = () => {
             fontWeight={700}
             gutterBottom
           >
-            Rizing Pay
+            RizeXpay
           </Typography>
           <Typography variant="body1" color="text.secondary" paragraph>
             In many small towns and remote areas, it has been a daunting task
@@ -30,7 +31,7 @@ const MidSection = () => {
             color="text.secondary"
             paragraph
           >
-            <strong>At Rizing Pay</strong>, we understand this problem and
+            <strong>At RizeXpay</strong>, we understand this problem and
             strive to resolve it. We’re on a mission to bring fundamental
             financial services directly to these underserved areas. By offering
             local merchants closest to your place, we offer a wide range of
@@ -39,7 +40,7 @@ const MidSection = () => {
             travel ticketing, PAN card applications, and loan EMI collections.
           </Typography>
           <Typography variant="body1" color="text.secondary">
-            <strong>Rizing Pay</strong> is not just about providing services;
+            <strong>RizeXpay</strong> is not just about providing services;
             it’s about transforming financial access and empowering local
             businesses. Our innovative payment solutions and robust support help
             merchants become key financial hubs in their communities, making
@@ -50,10 +51,12 @@ const MidSection = () => {
         {/* Image Section */}
         <Grid item xs={12} md={6}>
           <Box display="flex" justifyContent="center">
-            <img
-              src="https://finkeda.com/wp-content/uploads/2024/09/About-Us.png"
+            <Image
+              src={aboutUsImage.src}
               alt="About"
-              style={{ maxWidth: "100%", height: "auto" }}
+              width={500}
+              height={300}
+              // style={{ maxWidth: "100%", height: "auto" }}
             />
           </Box>
         </Grid>
