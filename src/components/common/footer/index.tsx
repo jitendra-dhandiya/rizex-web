@@ -53,7 +53,6 @@ const Footer = () => {
     { icon: <LinkedInIcon />, link: "https://www.linkedin.com" },
     { icon: <InstagramIcon />, link: "https://www.instagram.com" },
   ];
-  
 
   return (
     <Box
@@ -85,23 +84,30 @@ const Footer = () => {
               <Box sx={{ display: "flex", alignItems: "flex-start", mb: 1 }}>
                 <PhoneIcon sx={{ mr: 1, fontSize: 20 }} />
                 <Box>
-                  
-                  <Typography variant="body2">+91 9462359939</Typography>
+                  <Typography variant="body2">+91 89499 06078</Typography>
+                </Box>
+              </Box>
+              <Box sx={{ display: "flex", alignItems: "flex-start", mb: 1 }}>
+                <PhoneIcon sx={{ mr: 1, fontSize: 20 }} />
+                <Box>
+                  <Typography variant="body2">+91 95090 55925</Typography>
                 </Box>
               </Box>
               <Box sx={{ display: "flex", alignItems: "flex-start", mb: 1 }}>
                 <EmailIcon sx={{ mr: 1, fontSize: 20 }} />
                 <Box>
-                  <Typography variant="body2">rizexpaysolutionspvtltd@gmail.com</Typography>
+                  <Typography variant="body2">
+                    rizexpaysolutionspvtltd@gmail.com
+                  </Typography>
                   <Typography variant="body2">hr@rizeXpay.com</Typography>
                 </Box>
               </Box>
               <Box sx={{ display: "flex", alignItems: "flex-start" }}>
                 <LocationIcon sx={{ mr: 1, fontSize: 20 }} />
                 <Typography variant="body2">
-                  Tiwari Choraya Sursagar
+                  Plot No. 201,Vergy Colony Behind Maheshwari Nayati Nohra
                   <br />
-                  Kali Beri Jodhpur, Rajasthan 342024
+                  Jodhpur Rajasthan 342003
                 </Typography>
               </Box>
             </Box>
@@ -241,7 +247,8 @@ const Footer = () => {
           }}
         >
           <Typography variant="body2" color="white">
-            © {new Date().getFullYear()} RizeXpay Solutions Pvt Ltd. All rights reserved.
+            © {new Date().getFullYear()} RizeXpay Solutions Pvt Ltd. All rights
+            reserved.
           </Typography>
           <Box sx={{ display: "flex", gap: 2, mt: isMobile ? 2 : 0 }}>
             <Link

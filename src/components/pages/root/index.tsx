@@ -32,12 +32,12 @@ const RootPage = () => {
         <ServiceSectionMicroATM />
         <ServiceSectionPanCard />
       </Box>
-      <Box mt={2}>
+      {/* <Box mt={2}>
       <RetailerTestimonials/>
-      </Box>
-      <Box marginTop={2}>
+      </Box> */}
+      {/* <Box marginTop={2}>
       <AssociationsSection/>
-      </Box>
+      </Box> */}
       
     </Box>
   );
