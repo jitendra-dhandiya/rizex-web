@@ -111,6 +111,15 @@ const Footer = () => {
                 </Typography>
               </Box>
             </Box>
+
+
+
+
+
+
+
+
+            
             <Box sx={{ mt: 2 }}>
               {socialIcons.map((social, index) => (
                 <IconButton
