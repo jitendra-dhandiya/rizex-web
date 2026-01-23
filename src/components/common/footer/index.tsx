@@ -288,8 +288,4 @@
     );
   };
 
-
-
-
-  
   export default Footer;
