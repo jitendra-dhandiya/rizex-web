@@ -105,7 +105,8 @@
                 <Box sx={{ display: "flex", alignItems: "flex-start" }}>
                   <LocationIcon sx={{ mr: 1, fontSize: 20 }} />
                   <Typography variant="body2">
-                    Shree Ram Colony 
+                    Back Side Of Railway Station & Dadawari, 
+                    Shree Ram Colony  
                     <br />
                     Nagaur Rajasthan 341001
                   </Typography>
