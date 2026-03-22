@@ -84,13 +84,13 @@
                 <Box sx={{ display: "flex", alignItems: "flex-start", mb: 1 }}>
                   <PhoneIcon sx={{ mr: 1, fontSize: 20 }} />
                   <Box>
-                    <Typography variant="body2">+91 89499 06078</Typography>
+                    <Typography variant="body2">+91 90572 11049</Typography>
                   </Box>
                 </Box>
                 <Box sx={{ display: "flex", alignItems: "flex-start", mb: 1 }}>
                   <PhoneIcon sx={{ mr: 1, fontSize: 20 }} />
                   <Box>
-                    <Typography variant="body2">+91 95090 55925</Typography>
+                    <Typography variant="body2">+91 94623 59939</Typography>
                   </Box>
                 </Box>
                 <Box sx={{ display: "flex", alignItems: "flex-start", mb: 1 }}>
