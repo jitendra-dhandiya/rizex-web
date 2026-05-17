@@ -1,84 +1,89 @@
 import React from "react";
-import {
-  Box,
-  Typography,
-  Grid,
-  Card,
-  CardMedia,
-  Container,
-  useTheme,
-} from "@mui/material";
-import aepsImage from "../../../../../public/banksImages/aeps.png";
-import bbpsImage from "../../../../../public/banksImages/bbps.png";
-import ekoPayImage from "../../../../../public/banksImages/eko_india_logo.jpeg";
+import { Box, Container, Typography } from "@mui/material";
 
-const associations = [
-  { name: "Eko", src: ekoPayImage },
-  { name: "AEPS", src: aepsImage },
-  { name: "BBPS", src: bbpsImage },
+const partners = [
+  { name: "NPCI",    abbr: "NPCI",    full: "National Payments Corporation of India" },
+  { name: "BBPS",    abbr: "BBPS",    full: "Bharat Bill Payment System"             },
+  { name: "AePS",    abbr: "AePS",    full: "Aadhaar-enabled Payment System"         },
+  { name: "NSDL",    abbr: "NSDL",    full: "PAN Card Services"                      },
+  { name: "Eko",     abbr: "EKO",     full: "Eko India Financial Services"           },
+  { name: "IRDAI",   abbr: "IRDAI",   full: "Insurance Regulatory Authority"         },
 ];
 
 const AssociationsSection = () => {
-  const theme = useTheme(); // For theme usage
-
   return (
-    <Container maxWidth="lg">
-      <Box sx={{ textAlign: "center", py: 2 }}>
+    <Box
+      component="section"
+      aria-label="Regulatory partners and associations"
+      sx={{
+        py: { xs: 5, md: 7 },
+        bgcolor: "#FFFFFF",
+        borderTop: "1px solid #E2E8F0",
+        borderBottom: "1px solid #E2E8F0",
+      }}
+    >
+      <Container maxWidth="lg">
         <Typography
-          variant="h4"
-          fontWeight="bold"
-          gutterBottom
           sx={{
-            fontSize: { xs: "2rem", sm: "2rem" },
-            color: theme.palette.primary.main,
+            textAlign: "center",
+            fontSize: "0.72rem",
+            fontWeight: 700,
+            color: "#94A3B8",
+            letterSpacing: "0.12em",
+            textTransform: "uppercase",
+            mb: 4,
           }}
         >
-          OUR ASSOCIATIONS
+          Regulated, Certified & Trusted By
         </Typography>
+
         <Box
           sx={{
-            width: 120,
-            height: 4,
-            backgroundColor: theme.palette.primary.main,
-            margin: "auto",
-            mb: 3,
+            display: "flex",
+            flexWrap: "wrap",
+            justifyContent: "center",
+            alignItems: "center",
+            gap: { xs: 2, md: 3 },
           }}
-        />
-        <Grid container spacing={3} justifyContent="center">
-          {associations.map((item, index) => (
-            <Grid item xs={6} sm={4} md={3} lg={2} key={index}>
-              <Card
+        >
+          {partners.map((p) => (
+            <Box
+              key={p.name}
+              title={p.full}
+              sx={{
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+                justifyContent: "center",
+                bgcolor: "#F8FAFC",
+                border: "1px solid #E2E8F0",
+                borderRadius: "10px",
+                px: { xs: 2.5, md: 3.5 },
+                py: { xs: 1.75, md: 2 },
+                minWidth: 100,
+                transition: "border-color 0.2s, box-shadow 0.2s",
+                "&:hover": {
+                  borderColor: "#CBD5E1",
+                  boxShadow: "0 4px 12px rgba(0,0,0,0.06)",
+                },
+              }}
+            >
+              <Typography
+                aria-label={p.full}
                 sx={{
-                  display: "flex",
-                  justifyContent: "center",
-                  alignItems: "center",
-                  boxShadow: 3,
-                  borderRadius: 2,
-                  p: 2,
-                  height: 120,
-                  transition: "transform 0.3s ease, box-shadow 0.3s ease", // Smooth hover effect
-                  "&:hover": {
-                    transform: "scale(1.05)", // Slight zoom effect
-                    boxShadow: `0 10px 20px ${theme.palette.primary.light}`, // Hover shadow
-                  },
+                  fontSize: { xs: "0.9rem", md: "1rem" },
+                  fontWeight: 700,
+                  color: "#334155",
+                  letterSpacing: "0.03em",
                 }}
               >
-                <CardMedia
-                  component="img"
-                  image={item.src.src}
-                  alt={item.name}
-                  sx={{
-                    maxWidth: "80%",
-                    height: "auto",
-                    transition: "all 0.3s ease", // Smooth scaling for the image
-                  }}
-                />
-              </Card>
-            </Grid>
+                {p.abbr}
+              </Typography>
+            </Box>
           ))}
-        </Grid>
-      </Box>
-    </Container>
+        </Box>
+      </Container>
+    </Box>
   );
 };
 
